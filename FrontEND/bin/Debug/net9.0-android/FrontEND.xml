@@ -1,0 +1,19 @@
+<?xml version="1.0"?>
+<doc>
+    <assembly>
+        <name>FrontEND</name>
+    </assembly>
+    <members>
+        <member name="T:FrontEND.Gaurano.AnimationExtensions">
+            <summary>
+            🧩 Helper extension for smooth color transitions
+            </summary>
+        </member>
+        <member name="T:FrontEND.Resource">
+            <summary>
+            Android Resource Designer class.
+            Exposes the Android Resource designer assembly into the project Namespace.
+            </summary>
+        </member>
+    </members>
+</doc>

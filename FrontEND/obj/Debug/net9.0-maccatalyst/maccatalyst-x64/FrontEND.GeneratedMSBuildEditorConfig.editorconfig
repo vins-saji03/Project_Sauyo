@@ -1,0 +1,157 @@
+is_global = true
+build_property.EnableAotAnalyzer = 
+build_property.EnableSingleFileAnalyzer = 
+build_property.EnableTrimAnalyzer = false
+build_property.IncludeAllContentForSelfExtract = 
+build_property.TargetFramework = net9.0-maccatalyst
+build_property.TargetPlatformMinVersion = 
+build_property.UsingMicrosoftNETSdkWeb = 
+build_property.ProjectTypeGuids = 
+build_property.InvariantGlobalization = false
+build_property.PlatformNeutralAssembly = 
+build_property.EnforceExtendedAnalyzerRules = 
+build_property._SupportedPlatformList = Linux,macOS,Windows
+build_property.RootNamespace = FrontEND
+build_property.ProjectDir = C:\Users\Saji\source\repos\FrontEND\FrontEND\
+build_property.EnableComHosting = 
+build_property.EnableGeneratedComInterfaceComImportInterop = 
+build_property.EffectiveAnalysisLevelStyle = 9.0
+build_property.EnableCodeStyleSeverity = 
+
+[C:/Users/Saji/source/repos/FrontEND/FrontEND/App.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = FrontEND.App.xaml
+build_metadata.AdditionalFiles.TargetPath = App.xaml
+build_metadata.AdditionalFiles.RelativePath = App.xaml
+
+[C:/Users/Saji/source/repos/FrontEND/FrontEND/AppShell.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = FrontEND.AppShell.xaml
+build_metadata.AdditionalFiles.TargetPath = AppShell.xaml
+build_metadata.AdditionalFiles.RelativePath = AppShell.xaml
+
+[C:/Users/Saji/source/repos/FrontEND/FrontEND/Banaga/Analytics.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = FrontEND.Banaga.Analytics.xaml
+build_metadata.AdditionalFiles.TargetPath = Banaga\Analytics.xaml
+build_metadata.AdditionalFiles.RelativePath = Banaga\Analytics.xaml
+
+[C:/Users/Saji/source/repos/FrontEND/FrontEND/Banaga/Analytics2.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = FrontEND.Banaga.Analytics2.xaml
+build_metadata.AdditionalFiles.TargetPath = Banaga\Analytics2.xaml
+build_metadata.AdditionalFiles.RelativePath = Banaga\Analytics2.xaml
+
+[C:/Users/Saji/source/repos/FrontEND/FrontEND/Banaga/Analytics3.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = FrontEND.Banaga.Analytics3.xaml
+build_metadata.AdditionalFiles.TargetPath = Banaga\Analytics3.xaml
+build_metadata.AdditionalFiles.RelativePath = Banaga\Analytics3.xaml
+
+[C:/Users/Saji/source/repos/FrontEND/FrontEND/Banaga/Questions.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = FrontEND.Banaga.Questions.xaml
+build_metadata.AdditionalFiles.TargetPath = Banaga\Questions.xaml
+build_metadata.AdditionalFiles.RelativePath = Banaga\Questions.xaml
+
+[C:/Users/Saji/source/repos/FrontEND/FrontEND/Banaga/Response1.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = FrontEND.Banaga.Response1.xaml
+build_metadata.AdditionalFiles.TargetPath = Banaga\Response1.xaml
+build_metadata.AdditionalFiles.RelativePath = Banaga\Response1.xaml
+
+[C:/Users/Saji/source/repos/FrontEND/FrontEND/Gaurano/LandingPage.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = FrontEND.Gaurano.LandingPage.xaml
+build_metadata.AdditionalFiles.TargetPath = Gaurano\LandingPage.xaml
+build_metadata.AdditionalFiles.RelativePath = Gaurano\LandingPage.xaml
+
+[C:/Users/Saji/source/repos/FrontEND/FrontEND/Gaurano/LANDMAP.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = FrontEND.Gaurano.LANDMAP.xaml
+build_metadata.AdditionalFiles.TargetPath = Gaurano\LANDMAP.xaml
+build_metadata.AdditionalFiles.RelativePath = Gaurano\LANDMAP.xaml
+
+[C:/Users/Saji/source/repos/FrontEND/FrontEND/Gaurano/LoginPage.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = FrontEND.Gaurano.LoginPage.xaml
+build_metadata.AdditionalFiles.TargetPath = Gaurano\LoginPage.xaml
+build_metadata.AdditionalFiles.RelativePath = Gaurano\LoginPage.xaml
+
+[C:/Users/Saji/source/repos/FrontEND/FrontEND/Gaurano/MainMenuPage.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = FrontEND.Gaurano.MainMenuPage.xaml
+build_metadata.AdditionalFiles.TargetPath = Gaurano\MainMenuPage.xaml
+build_metadata.AdditionalFiles.RelativePath = Gaurano\MainMenuPage.xaml
+
+[C:/Users/Saji/source/repos/FrontEND/FrontEND/Gaurano/SelectGrd.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = FrontEND.Gaurano.SelectGrd.xaml
+build_metadata.AdditionalFiles.TargetPath = Gaurano\SelectGrd.xaml
+build_metadata.AdditionalFiles.RelativePath = Gaurano\SelectGrd.xaml
+
+[C:/Users/Saji/source/repos/FrontEND/FrontEND/Gaurano/SignUpPage.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = FrontEND.Gaurano.SignUpPage.xaml
+build_metadata.AdditionalFiles.TargetPath = Gaurano\SignUpPage.xaml
+build_metadata.AdditionalFiles.RelativePath = Gaurano\SignUpPage.xaml
+
+[C:/Users/Saji/source/repos/FrontEND/FrontEND/LandingPage.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = FrontEND.LandingPage.xaml
+build_metadata.AdditionalFiles.TargetPath = LandingPage.xaml
+build_metadata.AdditionalFiles.RelativePath = LandingPage.xaml
+
+[C:/Users/Saji/source/repos/FrontEND/FrontEND/MainPage.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = FrontEND.MainPage.xaml
+build_metadata.AdditionalFiles.TargetPath = MainPage.xaml
+build_metadata.AdditionalFiles.RelativePath = MainPage.xaml
+
+[C:/Users/Saji/source/repos/FrontEND/FrontEND/Resources/SignIn.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = FrontEND.Resources.SignIn.xaml
+build_metadata.AdditionalFiles.TargetPath = Resources\SignIn.xaml
+build_metadata.AdditionalFiles.RelativePath = Resources\SignIn.xaml
+
+[C:/Users/Saji/source/repos/FrontEND/FrontEND/Resources/Styles/Colors.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = FrontEND.Resources.Styles.Colors.xaml
+build_metadata.AdditionalFiles.TargetPath = Resources\Styles\Colors.xaml
+build_metadata.AdditionalFiles.RelativePath = Resources\Styles\Colors.xaml
+
+[C:/Users/Saji/source/repos/FrontEND/FrontEND/Resources/Styles/Styles.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = FrontEND.Resources.Styles.Styles.xaml
+build_metadata.AdditionalFiles.TargetPath = Resources\Styles\Styles.xaml
+build_metadata.AdditionalFiles.RelativePath = Resources\Styles\Styles.xaml
+
+[C:/Users/Saji/source/repos/FrontEND/FrontEND/Tresvalles/AboutPage.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = FrontEND.Tresvalles.AboutPage.xaml
+build_metadata.AdditionalFiles.TargetPath = Tresvalles\AboutPage.xaml
+build_metadata.AdditionalFiles.RelativePath = Tresvalles\AboutPage.xaml
+
+[C:/Users/Saji/source/repos/FrontEND/FrontEND/Tresvalles/popupnotify.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = FrontEND.Tresvalles.popupnotify.xaml
+build_metadata.AdditionalFiles.TargetPath = Tresvalles\popupnotify.xaml
+build_metadata.AdditionalFiles.RelativePath = Tresvalles\popupnotify.xaml
+
+[C:/Users/Saji/source/repos/FrontEND/FrontEND/Tresvalles/ProfilePage.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = FrontEND.Tresvalles.ProfilePage.xaml
+build_metadata.AdditionalFiles.TargetPath = Tresvalles\ProfilePage.xaml
+build_metadata.AdditionalFiles.RelativePath = Tresvalles\ProfilePage.xaml
+
+[C:/Users/Saji/source/repos/FrontEND/FrontEND/Tresvalles/SettingsPage.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = FrontEND.Tresvalles.SettingsPage.xaml
+build_metadata.AdditionalFiles.TargetPath = Tresvalles\SettingsPage.xaml
+build_metadata.AdditionalFiles.RelativePath = Tresvalles\SettingsPage.xaml
+
+[C:/Users/Saji/source/repos/FrontEND/FrontEND/Tresvalles/TutorialPage.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = FrontEND.Tresvalles.TutorialPage.xaml
+build_metadata.AdditionalFiles.TargetPath = Tresvalles\TutorialPage.xaml
+build_metadata.AdditionalFiles.RelativePath = Tresvalles\TutorialPage.xaml

@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="FrontEND.Gaurano.SignUpPage"
+             Title="SignUpPage">
+    <Grid>
+
+        <Image Source="backgimg.png" Aspect="AspectFill" />
+
+        <Border VerticalOptions="Center"
+            HorizontalOptions="Fill"
+            Margin="25"
+            Padding="20"
+            StrokeShape="RoundRectangle 15"
+            BackgroundColor="White">
+
+            <VerticalStackLayout Spacing="0">
+
+                <Label Text="Welcome Student!"
+                       FontSize="24"
+                       FontAttributes="Bold"
+                       HorizontalTextAlignment="Center"
+                       FontFamily="SuperCartoon"
+                       TextColor="Black"
+                       />
+
+                <Label Text="Tell us something about you!"
+                       FontSize="16"
+                       HorizontalTextAlignment="Center"
+                       Margin="0,0,0,15"
+                       FontFamily="SuperCartoon" 
+                       TextColor="Gray"
+                       />
+
+                <Label Text="First Name" Style="{StaticResource FormLabel}" />
+                <Entry x:Name="FirstNameEntry" 
+                       Placeholder="Example: Sisa" 
+                       Style="{StaticResource FormEntry}" />
+
+                <Label Text="Last Name" Style="{StaticResource FormLabel}" />
+                <Entry x:Name="LastNameEntry" 
+                       Placeholder="Example: Antido" 
+                       Style="{StaticResource FormEntry}" />
+
+                <Label Text="Nickname" Style="{StaticResource FormLabel}" />
+                <Entry x:Name="NicknameEntry" 
+                       Placeholder="Example: Sisa cute" 
+                       Style="{StaticResource FormEntry}" />
+
+                <Label Text="Birthday" Style="{StaticResource FormLabel}" />
+                <DatePicker x:Name="BirthdayPicker" />
+
+                <Label Text="Barangay" Style="{StaticResource FormLabel}" />
+                <Entry x:Name="BarangayEntry" 
+                       Style="{StaticResource FormEntry}" />
+
+                <Label Text="Sex" Style="{StaticResource FormLabel}" />
+                <Grid ColumnDefinitions="*,*" ColumnSpacing="10" HorizontalOptions="Fill">
+                    <Button x:Name="MaleButton" 
+                            Text="Male" 
+                            BackgroundColor="#4A90E2" 
+                            TextColor="White"
+                            CornerRadius="20"
+                            FontFamily="SuperCartoon"
+                            Grid.Column="0" />
+                    <Button x:Name="FemaleButton" 
+                            Text="Female" 
+                            BackgroundColor="#E84393"
+                            TextColor="White"
+                            CornerRadius="20"
+                            FontFamily="SuperCartoon"
+                            Grid.Column="1" />
+                </Grid>
+
+                <Grid ColumnDefinitions="*,*" ColumnSpacing="10" Margin="0,20,0,0">
+                    <Button x:Name="ConfirmBtn" 
+                            Text="Confirm"
+                            Grid.Column="0"
+                            Style="{StaticResource ConfirmButton}"
+                            Clicked="OnConfirmClicked" />
+
+                    <Button x:Name="CancelBtn" 
+                            Text="Cancel"
+                            Grid.Column="1"
+                            Style="{StaticResource CancelButton}"
+                            Clicked="OnCancelClicked" />
+                </Grid>
+
+            </VerticalStackLayout>
+        </Border>
+    </Grid>
+</ContentPage>

@@ -1,0 +1,313 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="FrontEND.Banaga.Response1"
+             Title="Response1"
+    BackgroundColor="Black">
+
+    <!-- 💬 GLOBAL FONT SETTINGS + ANIMATIONS -->
+    <ContentPage.Resources>
+        <ResourceDictionary>
+            <Style TargetType="Label">
+                <Setter Property="FontFamily" Value="SuperCartoon" />
+            </Style>
+            <Style TargetType="Button">
+                <Setter Property="FontFamily" Value="SuperCartoon" />
+            </Style>
+
+            <!-- Continue Button Style -->
+            <Style x:Key="ContinueButtonStyle" TargetType="Button">
+                <Setter Property="BackgroundColor" Value="#5ED759" />
+                <Setter Property="TextColor" Value="Black" />
+                <Setter Property="FontSize" Value="18" />
+                <Setter Property="FontAttributes" Value="Bold" />
+                <Setter Property="CornerRadius" Value="17" />
+                <Setter Property="WidthRequest" Value="140" />
+                <Setter Property="HeightRequest" Value="45" />
+                <Setter Property="Shadow">
+                    <Setter.Value>
+                        <Shadow Brush="Black"
+                                Opacity="0.25"
+                                Offset="0,4"
+                                Radius="6" />
+                    </Setter.Value>
+                </Setter>
+
+                <Setter Property="VisualStateManager.VisualStateGroups">
+                    <VisualStateGroupList>
+                        <VisualStateGroup x:Name="CommonStates">
+                            <VisualState x:Name="Normal">
+                                <VisualState.Setters>
+                                    <Setter Property="BackgroundColor" Value="#5ED759" />
+                                    <Setter Property="TextColor" Value="Black" />
+                                    <Setter Property="Scale" Value="1" />
+                                </VisualState.Setters>
+                            </VisualState>
+                            <VisualState x:Name="Pressed">
+                                <VisualState.Setters>
+                                    <Setter Property="BackgroundColor" Value="#4CAF50" />
+                                    <Setter Property="TextColor" Value="White" />
+                                    <Setter Property="Scale" Value="0.95" />
+                                </VisualState.Setters>
+                            </VisualState>
+                        </VisualStateGroup>
+                    </VisualStateGroupList>
+                </Setter>
+            </Style>
+
+            <!-- Megaphone ImageButton Style -->
+            <Style x:Key="MegaphoneButtonStyle" TargetType="ImageButton">
+                <Setter Property="WidthRequest" Value="35" />
+                <Setter Property="HeightRequest" Value="35" />
+                <Setter Property="BackgroundColor" Value="Transparent" />
+                <Setter Property="BorderColor" Value="Transparent" />
+                <Setter Property="BorderWidth" Value="0" />
+                <Setter Property="Padding" Value="0" />
+
+                <Setter Property="VisualStateManager.VisualStateGroups">
+                    <VisualStateGroupList>
+                        <VisualStateGroup x:Name="CommonStates">
+                            <VisualState x:Name="Normal">
+                                <VisualState.Setters>
+                                    <Setter Property="Scale" Value="1" />
+                                    <Setter Property="Opacity" Value="1" />
+                                </VisualState.Setters>
+                            </VisualState>
+                            <VisualState x:Name="Pressed">
+                                <VisualState.Setters>
+                                    <Setter Property="Scale" Value="0.85" />
+                                    <Setter Property="Opacity" Value="0.7" />
+                                </VisualState.Setters>
+                            </VisualState>
+                        </VisualStateGroup>
+                    </VisualStateGroupList>
+                </Setter>
+            </Style>
+
+            <!-- Close Button Style -->
+            <Style x:Key="CloseButtonStyle" TargetType="Button">
+                <Setter Property="TextColor" Value="White" />
+                <Setter Property="BackgroundColor" Value="#C5172E" />
+                <Setter Property="FontAttributes" Value="Bold" />
+                <Setter Property="CornerRadius" Value="13" />
+                <Setter Property="WidthRequest" Value="40" />
+                <Setter Property="HeightRequest" Value="40" />
+                <Setter Property="Shadow">
+                    <Setter.Value>
+                        <Shadow Brush="Black"
+                    Opacity="0.25"
+                    Offset="0,4"
+                    Radius="6" />
+                    </Setter.Value>
+                </Setter>
+
+                <Setter Property="VisualStateManager.VisualStateGroups">
+                    <VisualStateGroupList>
+                        <VisualStateGroup x:Name="CommonStates">
+                            <VisualState x:Name="Normal">
+                                <VisualState.Setters>
+                                    <Setter Property="BackgroundColor" Value="#C5172E" />
+                                    <Setter Property="Scale" Value="1" />
+                                </VisualState.Setters>
+                            </VisualState>
+                            <VisualState x:Name="Pressed">
+                                <VisualState.Setters>
+                                    <Setter Property="BackgroundColor" Value="#9E1325" />
+                                    <Setter Property="Scale" Value="0.8" />
+                                </VisualState.Setters>
+                            </VisualState>
+                        </VisualStateGroup>
+                    </VisualStateGroupList>
+                </Setter>
+            </Style>
+
+        </ResourceDictionary>
+    </ContentPage.Resources>
+
+    <Grid>
+        <!-- Background -->
+        <Image Source="darkest.png"
+               Aspect="AspectFill" />
+
+        <!-- Main Content -->
+        <ScrollView>
+            <VerticalStackLayout Padding="10,60,10,10" Spacing="10">
+
+                <!-- Easy/Difficulty Label -->
+                <Label x:Name="DifficultyLabel"
+                       Text="Easy"
+                       FontSize="32"
+                       FontAttributes="Bold"
+                       FontFamily="{OnPlatform Android='Verdana', WinUI='Verdana'}"
+                       TextColor="#5ED759"
+                       HorizontalOptions="Center"
+                       Margin="0,-20,0,0"/>
+
+                <!-- Question Label -->
+                <Label x:Name="QuestionLabel"
+                       Text="Question 1"
+                       FontSize="18"
+                       FontAttributes="Bold"
+                       FontFamily="{OnPlatform Android='Verdana', WinUI='Verdana'}"
+                       TextColor="White"
+                       HorizontalOptions="Center"
+                       Margin="0,-15,0,10"/>
+
+                <!-- Image Border with Megaphone -->
+                <Border
+                    Stroke="#B6771D"
+                    BackgroundColor="White"
+                    StrokeThickness="2"
+                    Padding="0"
+                    HorizontalOptions="Center"
+                    VerticalOptions="Center"
+                    WidthRequest="300"
+                    HeightRequest="200"
+                    Margin="0,0,0,15">
+                    <Border.StrokeShape>
+                        <RoundRectangle CornerRadius="13" />
+                    </Border.StrokeShape>
+                    <Grid>
+                        <!-- Main Image -->
+                        <Image x:Name="QuestionImage"
+                               Source="sunny.png"
+                               Aspect="AspectFit"
+                               Margin="10"/>
+                        <!-- Megaphone Button -->
+                        <ImageButton x:Name="MegaphoneButton"
+                                     Source="megaphone.png"
+                                     Style="{StaticResource MegaphoneButtonStyle}"
+                                     HorizontalOptions="End"
+                                     VerticalOptions="Start"
+                                     Margin="8"/>
+                    </Grid>
+                </Border>
+
+                <!-- Info Border with Correct Answer -->
+                <Border x:Name="InfoBorder"
+                        BackgroundColor="White"
+                        Stroke="#B6771D"
+                        StrokeThickness="2"
+                        Padding="15"
+                        HorizontalOptions="Fill"
+                        Margin="10,0,10,10">
+                    <Border.StrokeShape>
+                        <RoundRectangle CornerRadius="13" />
+                    </Border.StrokeShape>
+
+                    <VerticalStackLayout Spacing="8"
+                                         HorizontalOptions="Center"
+                                         VerticalOptions="Center">
+
+                        <!-- Correct Label with Megaphone -->
+                        <HorizontalStackLayout HorizontalOptions="Center" Spacing="10">
+                            <Label Text="CORRECT!"
+                                   FontSize="32"
+                                   FontAttributes="Bold"
+                                   TextColor="#5ED759"
+                                   VerticalOptions="Center"/>
+
+                            <!-- 
+                            PAG MALI SAGOT 
+                            
+                                    <Label Text="Nice Try!!"
+                                   FontSize="32"
+                                   FontAttributes="Bold"
+                                   TextColor="#A05CFF"
+                                   VerticalOptions="Center"/> 
+                                -->
+                            <ImageButton 
+                                x:Name="MegaphoneBtn2"
+                                Source="megaphone.png"
+                                         Style="{StaticResource MegaphoneButtonStyle}"
+                                   HeightRequest="30"
+                                   WidthRequest="30"
+                                   VerticalOptions="Center"/>
+                        </HorizontalStackLayout>
+
+                        <!-- Description -->
+                        <Label 
+                            x:Name="DescriptionLabel"
+                            Text="THE IMAGE SHOWN ABOVE IS THE SUN."
+                            FontSize="20"
+                            FontAttributes="Bold"
+                            TextColor="Black"
+                            HorizontalOptions="Center"
+                            HorizontalTextAlignment="Center"
+                            LineBreakMode="WordWrap"
+                            Margin="0,5,0,5"/>
+
+                        <!-- Fun Fact Label -->
+                        <Label Text="FUN FACT!"
+                               FontSize="28"
+                               FontAttributes="Bold"
+                               TextColor="#00BFFF"
+                               HorizontalOptions="Center"
+                               Margin="0,5,0,0"/>
+
+                        <!-- Fun Fact Description -->
+                        <Label 
+                            x:Name="FunFactDescriptionLabel"
+                            Text="THE SUN IS THE CENTER OF OUR SOLAR SYSTEM."
+                            FontSize="18"
+                            FontAttributes="Bold"
+                            TextColor="Black"
+                            HorizontalOptions="Center"
+                            HorizontalTextAlignment="Center"
+                            LineBreakMode="WordWrap"
+                            Margin="0,0,0,10"/>
+
+                        <!-- Continue Button -->
+                        <Button x:Name="ContinueButton"
+                                Text="CONTINUE"
+                                Style="{StaticResource ContinueButtonStyle}"
+                                HorizontalOptions="Center"
+                                Margin="0,5,0,0"
+                                Clicked="OnContinueClicked"/>
+                    </VerticalStackLayout>
+                </Border>
+            </VerticalStackLayout>
+        </ScrollView>
+
+        <!-- OVERLAY UI ELEMENTS (X button + Score) - Always on Top -->
+        <Grid Padding="10"
+              RowDefinitions="Auto"
+              ColumnDefinitions="Auto,*,Auto"
+              
+              VerticalOptions="Start">
+
+            <!-- X Button -->
+            <Button 
+                x:Name="CloseButton"
+                 Text="X"
+                 Style="{StaticResource CloseButtonStyle}"
+                 HorizontalOptions="Start"
+                 VerticalOptions="Start"
+                 Margin="10"
+                    Clicked="OnCloseClicked"/>
+
+            <!-- Score Frame -->
+            <Border Grid.Column="2"
+                    Stroke="Transparent"
+                    BackgroundColor="LightGray"
+                    StrokeThickness="0"
+                    Padding="10,5"
+                    HorizontalOptions="End"
+                    VerticalOptions="Start"
+                    InputTransparent="False"
+                    Margin="0">
+                <Border.StrokeShape>
+                    <RoundRectangle CornerRadius="10" />
+                </Border.StrokeShape>
+                <Label x:Name="ScoreLabel"
+                       Text="Score: 5/5"
+                       FontSize="12"
+                       FontAttributes="Bold"
+                       FontFamily="{OnPlatform Android='Roboto', WinUI='Segoe UI'}"
+                       TextColor="Black"
+                       HorizontalOptions="Center"
+                       VerticalOptions="Center"/>
+            </Border>
+        </Grid>
+    </Grid>
+</ContentPage>

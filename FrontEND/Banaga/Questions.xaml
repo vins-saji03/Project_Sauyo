@@ -1,0 +1,327 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="FrontEND.Banaga.Questions"
+             Title="Questions"
+    BackgroundImageSource="class4.png">
+
+    <ContentPage.Resources>
+        <ResourceDictionary>
+            <!-- Choice Buttons Animation Style -->
+            <Style x:Key="ChoiceButtonStyle" TargetType="Button">
+                <Setter Property="TextColor" Value="#B6771D" />
+                <Setter Property="BackgroundColor" Value="White" />
+                <Setter Property="FontAttributes" Value="Bold" />
+                <Setter Property="HeightRequest" Value="60" />
+                <Setter Property="CornerRadius" Value="12" />
+                <Setter Property="Shadow">
+                    <Setter.Value>
+                        <Shadow Brush="Black"
+                            Opacity="0.25"
+                            Offset="0,4"
+                            Radius="6" />
+                    </Setter.Value>
+                </Setter>
+
+                <Setter Property="VisualStateManager.VisualStateGroups">
+                    <VisualStateGroupList>
+                        <VisualStateGroup x:Name="CommonStates">
+                            <VisualState x:Name="Normal">
+                                <VisualState.Setters>
+                                    <Setter Property="BackgroundColor" Value="White" />
+                                    <Setter Property="TextColor" Value="#B6771D" />
+                                    <Setter Property="Scale" Value="1" />
+                                </VisualState.Setters>
+                            </VisualState>
+                            <VisualState x:Name="Pressed">
+                                <VisualState.Setters>
+                                    <Setter Property="BackgroundColor" Value="#B6771D" />
+                                    <Setter Property="TextColor" Value="White" />
+                                    <Setter Property="Scale" Value="0.95" />
+                                </VisualState.Setters>
+                            </VisualState>
+                        </VisualStateGroup>
+                    </VisualStateGroupList>
+                </Setter>
+            </Style>
+
+            <!-- Skip Button Style -->
+            <Style x:Key="SkipButtonStyle" TargetType="Button">
+                <Setter Property="TextColor" Value="White" />
+                <Setter Property="BackgroundColor" Value="#DA951F" />
+                <Setter Property="FontSize" Value="18" />
+                <Setter Property="FontAttributes" Value="Bold" />
+                <Setter Property="CornerRadius" Value="13" />
+                <Setter Property="WidthRequest" Value="138" />
+                <Setter Property="HeightRequest" Value="49" />
+                <Setter Property="Shadow">
+                    <Setter.Value>
+                        <Shadow Brush="Black"
+                            Opacity="0.25"
+                            Offset="0,4"
+                            Radius="6" />
+                    </Setter.Value>
+                </Setter>
+
+                <Setter Property="VisualStateManager.VisualStateGroups">
+                    <VisualStateGroupList>
+                        <VisualStateGroup x:Name="CommonStates">
+                            <VisualState x:Name="Normal">
+                                <VisualState.Setters>
+                                    <Setter Property="BackgroundColor" Value="#DA951F" />
+                                    <Setter Property="TextColor" Value="White" />
+                                    <Setter Property="Scale" Value="1" />
+                                </VisualState.Setters>
+                            </VisualState>
+                            <VisualState x:Name="Pressed">
+                                <VisualState.Setters>
+                                    <Setter Property="BackgroundColor" Value="#B6771D" />
+                                    <Setter Property="TextColor" Value="White" />
+                                    <Setter Property="Scale" Value="0.95" />
+                                </VisualState.Setters>
+                            </VisualState>
+                        </VisualStateGroup>
+                    </VisualStateGroupList>
+                </Setter>
+            </Style>
+
+            <!-- Close Button Style -->
+            <Style x:Key="CloseButtonStyle" TargetType="Button">
+                <Setter Property="TextColor" Value="White" />
+                <Setter Property="BackgroundColor" Value="#C5172E" />
+                <Setter Property="FontAttributes" Value="Bold" />
+                <Setter Property="CornerRadius" Value="13" />
+                <Setter Property="WidthRequest" Value="40" />
+                <Setter Property="HeightRequest" Value="40" />
+                <Setter Property="Shadow">
+                    <Setter.Value>
+                        <Shadow Brush="Black"
+                            Opacity="0.25"
+                            Offset="0,4"
+                            Radius="6" />
+                    </Setter.Value>
+                </Setter>
+
+                <Setter Property="VisualStateManager.VisualStateGroups">
+                    <VisualStateGroupList>
+                        <VisualStateGroup x:Name="CommonStates">
+                            <VisualState x:Name="Normal">
+                                <VisualState.Setters>
+                                    <Setter Property="BackgroundColor" Value="#C5172E" />
+                                    <Setter Property="Scale" Value="1" />
+                                </VisualState.Setters>
+                            </VisualState>
+                            <VisualState x:Name="Pressed">
+                                <VisualState.Setters>
+                                    <Setter Property="BackgroundColor" Value="#9E1325" />
+                                    <Setter Property="Scale" Value="0.8" />
+                                </VisualState.Setters>
+                            </VisualState>
+                        </VisualStateGroup>
+                    </VisualStateGroupList>
+                </Setter>
+            </Style>
+
+            <!-- Megaphone ImageButton Style -->
+            <Style x:Key="MegaphoneButtonStyle" TargetType="ImageButton">
+                <Setter Property="WidthRequest" Value="35" />
+                <Setter Property="HeightRequest" Value="35" />
+                <Setter Property="BackgroundColor" Value="Transparent" />
+                <Setter Property="BorderColor" Value="Transparent" />
+                <Setter Property="BorderWidth" Value="0" />
+                <Setter Property="CornerRadius" Value="17" />
+                <Setter Property="Padding" Value="5" />
+
+                <Setter Property="VisualStateManager.VisualStateGroups">
+                    <VisualStateGroupList>
+                        <VisualStateGroup x:Name="CommonStates">
+                            <VisualState x:Name="Normal">
+                                <VisualState.Setters>
+                                    <Setter Property="Scale" Value="1" />
+                                    <Setter Property="Opacity" Value="1" />
+                                </VisualState.Setters>
+                            </VisualState>
+                            <VisualState x:Name="Pressed">
+                                <VisualState.Setters>
+                                    <Setter Property="Scale" Value="0.85" />
+                                    <Setter Property="Opacity" Value="0.7" />
+                                </VisualState.Setters>
+                            </VisualState>
+                        </VisualStateGroup>
+                    </VisualStateGroupList>
+                </Setter>
+            </Style>
+
+        </ResourceDictionary>
+    </ContentPage.Resources>
+
+    <Grid>
+
+        <VerticalStackLayout
+        Padding="10,50,10,20"
+        Spacing="8"
+        HorizontalOptions="Fill"
+        VerticalOptions="Start">
+
+            <!-- Difficulty Label -->
+            <Label
+            x:Name="DifficultyLabel"
+            Text="Difficulty"
+            FontFamily="Verdana"
+            FontSize="24"
+            FontAttributes="Bold"
+            TextColor="#5ED759"
+            HorizontalOptions="Center"
+            Margin="0,-10,0,0"/>
+
+            <!-- Question Label -->
+            <Label
+            x:Name="QuestionLabel"
+            Text="Question 1"
+            FontFamily="Verdana"
+            FontSize="18"
+            FontAttributes="Bold"
+            TextColor="White"
+            HorizontalOptions="Center"
+            Margin="0,-5,0,5"/>
+
+            <Frame
+            BorderColor="#B6771D"
+            BackgroundColor="White"
+            CornerRadius="13"
+            Padding="0"
+            HorizontalOptions="Center"
+            VerticalOptions="Center"
+            WidthRequest="280"
+            HeightRequest="200">
+
+                <Grid>
+                    <!-- Main Image -->
+                    <Image
+                    x:Name="QuestionImage"
+                    Source="sun.jpg"
+                    Aspect="AspectFit"
+                    Margin="10"/>
+
+                    <ImageButton
+                    x:Name="MegaphoneButton"
+                    Source="megaphone.png"
+                    Style="{StaticResource MegaphoneButtonStyle}"
+                    HorizontalOptions="End"
+                    VerticalOptions="Start"
+                    Margin="8"/>
+                </Grid>
+            </Frame>
+
+            <Label
+            x:Name="QuestionTextLabel"
+            Text="What's in the Picture?"
+            FontSize="18"
+            FontAttributes="Bold"
+            TextColor="White"
+            HorizontalOptions="Center"/>
+
+            <Button 
+            x:Name="Btn1"
+            Text="Choice 1"
+            Style="{StaticResource ChoiceButtonStyle}"/>
+
+            <Button 
+            x:Name="Btn2"
+            Text="Choice 2"
+            Style="{StaticResource ChoiceButtonStyle}"/>
+
+            <Button 
+            x:Name="Btn3"
+            Text="Choice 3"
+            Style="{StaticResource ChoiceButtonStyle}"/>
+
+            <Button 
+            x:Name="Btn4"
+            Text="Choice 4"
+            Style="{StaticResource ChoiceButtonStyle}"/>
+
+            <Button
+            x:Name="SkipButton"
+            Text="Skip"
+            Style="{StaticResource SkipButtonStyle}"
+            HorizontalOptions="Center"
+            Margin="0,10,0,0" />
+
+            <Label
+            x:Name="SkipLabel"
+            Text="Available Skip: 3"
+            FontSize="18"
+            FontAttributes="Bold"
+            TextColor="White"
+            HorizontalOptions="Center"/>
+
+
+            <!-- 
+                        PALAGAY NETONG CODE NATO KAPAG NAGKAMALI, ITO YUNG LALABAS NA COLOR
+                         <VisualState x:Name="WrongAnswer">
+                            <VisualState.Setters>
+                                <Setter Property="BackgroundColor" Value="#C5172E" />
+                                <Setter Property="TextColor" Value="White" />
+                                <Setter Property="Scale" Value="1" />
+                            </VisualState.Setters>
+                        </VisualState>
+                        -->
+
+            <!-- 
+                        PALAGAY NAMAN NETONG CODE NATO KAPAG TAMA, ITO YUNG LALABAS NA COLOR
+                         <VisualState x:Name="CorrectAnswer">
+                            <VisualState.Setters>
+                                <Setter Property="BackgroundColor" Value="#08CB00" />
+                                <Setter Property="TextColor" Value="White" />
+                                <Setter Property="Scale" Value="1" />
+                            </VisualState.Setters>
+                        </VisualState>
+                        -->
+
+        </VerticalStackLayout>
+
+        <!-- OVERLAY UI ELEMENTS (X button + Score) -->
+        <Grid
+          Padding="10"
+          RowDefinitions="Auto"
+          ColumnDefinitions="Auto,*"
+          VerticalOptions="Start"
+          HeightRequest="70">
+
+            <!-- X Button -->
+            <Button
+            x:Name="CloseButton"
+            Text="X"
+            Style="{StaticResource CloseButtonStyle}"
+            HorizontalOptions="Start"
+            VerticalOptions="Start"
+            Margin="10" />
+
+            <!-- Score Frame -->
+            <Frame
+            Grid.Column="1"
+            CornerRadius="10"
+            Padding="10,5"
+            BackgroundColor="LightGray"
+            BorderColor="Transparent"
+            HasShadow="True"
+            HorizontalOptions="End"
+            Margin="40,10,0,0"
+            VerticalOptions="Start"
+            InputTransparent="False">
+
+                <Label
+                x:Name="ScoreLabel"
+                Text="Score: 0/5"
+                FontFamily="Verdana"
+                FontSize="12"
+                FontAttributes="Bold"
+                TextColor="Black"
+                HorizontalOptions="Center"
+                VerticalOptions="Center"/>
+            </Frame>
+
+        </Grid>
+    </Grid>
+    </ContentPage>

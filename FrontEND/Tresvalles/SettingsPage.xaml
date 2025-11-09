@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="FrontEND.Tresvalles.SettingsPage"
+             Title="SettingsPage"
+    BackgroundImageSource="class1.png">
+    
+    <AbsoluteLayout>
+        <Grid AbsoluteLayout.LayoutBounds="71, 66">
+            <Label Text="SETTINGS" FontSize="64" TextColor="Black" TranslationX="2" TranslationY="2"/>
+            <Label Text="SETTINGS" FontSize="64" TextColor="White"/>
+        </Grid>
+
+        <Image x:Name="silence_button" Source="silence_button.png" HeightRequest="48" AbsoluteLayout.LayoutBounds="38, 180">
+            <Image.GestureRecognizers>
+                <TapGestureRecognizer Tapped="MuteTapped"/>
+            </Image.GestureRecognizers>
+        </Image>
+        <Image x:Name="music_button" Source="music_button.png" HeightRequest="48" AbsoluteLayout.LayoutBounds="325, 180">
+            <Image.GestureRecognizers>
+                <TapGestureRecognizer Tapped="MusicTapped"/>
+            </Image.GestureRecognizers>
+        </Image>
+        <Image x:Name="back_button" Source="back_button.png" HeightRequest="48" AbsoluteLayout.LayoutBounds="11, 853">
+            <Image.GestureRecognizers>
+                <TapGestureRecognizer Tapped="BackTapped"/>
+            </Image.GestureRecognizers>
+        </Image>
+        <Grid AbsoluteLayout.LayoutBounds="36, 257">
+            <Button Text="PROFILE" TextColor="Black" TranslationX="2" TranslationY="2" FontSize="32" CornerRadius="16" HeightRequest="55" WidthRequest="335" Clicked="ProfileClicked">
+                <Button.Background>
+                    <LinearGradientBrush StartPoint="0, 0" EndPoint="1, 0">
+                        <GradientStop Color="#FFFFFF" Offset="0.0"/>
+                        <GradientStop Color="#3C467B" Offset="0.5"/>
+                    </LinearGradientBrush>
+                </Button.Background>
+            </Button>
+            <Button x:Name="profile_button" Text="PROFILE" FontSize="32" CornerRadius="16" HeightRequest="55" WidthRequest="335"  Clicked="ProfileClicked">
+            </Button>
+        </Grid>
+        <Image Source="student1.png" HeightRequest="50" AbsoluteLayout.LayoutBounds="51, 261"/>
+
+        <Grid AbsoluteLayout.LayoutBounds="36, 327">
+            <Button Text="THEMES" TextColor="Black" TranslationX="2" TranslationY="2" FontSize="32" CornerRadius="13" HeightRequest="55" WidthRequest="335" Clicked="ThemesClicked">
+                <Button.Background>
+                    <LinearGradientBrush StartPoint="0, 0" EndPoint="1, 0">
+                        <GradientStop Color="#FFFFFF" Offset="0.0"/>
+                        <GradientStop Color="#FF9D00" Offset="0.5"/>
+                    </LinearGradientBrush>
+                </Button.Background>
+            </Button>
+            <Button x:Name="themes_button" Text="THEMES" FontSize="32" CornerRadius="13" HeightRequest="55" WidthRequest="335" AbsoluteLayout.LayoutBounds="38, 329" Clicked="ThemesClicked">
+            </Button>
+        </Grid>
+        <Image Source="themes.png" HeightRequest="50" AbsoluteLayout.LayoutBounds="51, 331"/>
+
+        <Grid  AbsoluteLayout.LayoutBounds="36, 397">
+            <Button Text="ACHIEVEMENTS" TextColor="Black" TranslationX="2" TranslationY="2" FontSize="32" CornerRadius="13" HeightRequest="55" WidthRequest="335" Clicked="AchievementsClicked">
+                <Button.Background>
+                    <LinearGradientBrush StartPoint="0, 0" EndPoint="1, 0">
+                        <GradientStop Color="#FFFFFF" Offset="0.0"/>
+                        <GradientStop Color="#CA22A6" Offset="0.5"/>
+                    </LinearGradientBrush>
+                </Button.Background>
+            </Button>
+            <Button x:Name="achievements_button" Text="ACHIEVEMENTS" FontSize="32" CornerRadius="13" HeightRequest="55" WidthRequest="335" AbsoluteLayout.LayoutBounds="38, 399" Clicked="AchievementsClicked">
+            </Button>
+        </Grid>
+        <Image Source="gold.png" HeightRequest="50" AbsoluteLayout.LayoutBounds="51, 401"/>
+
+        <Grid AbsoluteLayout.LayoutBounds="101, 695">
+            <Button Text="Sign Out" TextColor="Black" TranslationX="2" TranslationY="2" FontSize="32" CornerRadius="16" HeightRequest="50" WidthRequest="220" Clicked="ProfileClicked">
+                <Button.Background>
+                    <LinearGradientBrush StartPoint="0, 0" EndPoint="1, 0">
+                        <GradientStop Color="#872626" Offset="0.0"/>
+                        <GradientStop Color="#ED4343" Offset="1.5"/>
+                    </LinearGradientBrush>
+                </Button.Background>
+            </Button>
+            <Button x:Name="signout_button" Text="Sign Out" FontSize="32" CornerRadius="16" HeightRequest="50"  WidthRequest="220" Clicked="ProfileClicked">
+            </Button>
+        </Grid>
+    </AbsoluteLayout>
+</ContentPage>

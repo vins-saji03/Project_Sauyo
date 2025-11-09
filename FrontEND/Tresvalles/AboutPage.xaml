@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="FrontEND.Tresvalles.AboutPage"
+             Title="AboutPage"
+    BackgroundImageSource="class1.png">
+
+    <Grid>
+
+        <!-- Scrollable Content -->
+        <ScrollView>
+            <VerticalStackLayout
+              x:Name="AboutContentLayout"
+              Padding="30,75"
+              Spacing="25">
+
+                <!-- PAGE TITLE -->
+                <Grid 
+                  x:Name="TitleContainer"
+                  HorizontalOptions="Center">
+
+                    <!-- Stroke -->
+                    <Label
+                      x:Name="TitleStrokeLabel"
+                      Text="ABOUT"
+                      FontFamily="SuperCartoon"
+                      FontSize="64"
+                      TextColor="Black"
+                      TranslationX="2"
+                      TranslationY="2"/>
+
+                    <!-- Main Title -->
+                    <Label
+                      x:Name="TitleMainLabel"
+                      Text="ABOUT"
+                      FontFamily="SuperCartoon"
+                      FontSize="64"
+                      TextColor="White"/>
+                </Grid>
+
+                <!-- ABOUT TEXT BLOCK -->
+                <Grid 
+                  x:Name="AboutTextContainer"
+                  HorizontalOptions="Center"
+                  Margin="0,20,0,0">
+
+                    <!-- Stroke -->
+                    <Label
+                      x:Name="AboutTextStroke"
+                      Text="Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum."
+                      FontFamily="SuperCartoon"
+                      FontSize="24"
+                      TextColor="Black"
+                      TranslationX="2"
+                      TranslationY="2"
+                      LineBreakMode="WordWrap"
+                      HorizontalTextAlignment="Center"
+                      HorizontalOptions="Center"
+                      LineHeight="1.5"/>
+
+                    <!-- Main Text -->
+                    <Label
+                      x:Name="AboutTextMain"
+                      Text="Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum."
+                      FontFamily="SuperCartoon"
+                      FontSize="24"
+                      TextColor="#FFC50F"
+                      LineBreakMode="WordWrap"
+                      HorizontalTextAlignment="Center"
+                      HorizontalOptions="Center"
+                      LineHeight="1.5"/>
+                </Grid>
+
+            </VerticalStackLayout>
+        </ScrollView>
+
+        <!-- BACK BUTTON -->
+        <ImageButton
+          x:Name="back_button"
+          Source="back_button.png"
+          WidthRequest="55"
+          HeightRequest="55"
+          BackgroundColor="Transparent"
+          HorizontalOptions="Start"
+          VerticalOptions="End"
+          Margin="20" />
+
+    </Grid>
+
+</ContentPage>
+

@@ -1,0 +1,147 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="FrontEND.Gaurano.LoginPage"
+             Title="LoginPage"
+             BackgroundColor="Black">
+
+    <AbsoluteLayout>
+
+        <!-- Background -->
+        <Image Source="class1.png"
+               Aspect="AspectFill"
+               AbsoluteLayout.LayoutBounds="0,0,1,1"
+               AbsoluteLayout.LayoutFlags="All" />
+
+        <!-- Owl (left) -->
+        <Image Source="oyo.png"
+               WidthRequest="120"
+               HeightRequest="150"
+               AbsoluteLayout.LayoutBounds="0,0.16,70,80"
+               AbsoluteLayout.LayoutFlags="PositionProportional" />
+
+        <!-- Yellow Bird (right) -->
+        <Image Source="sisa.png"
+               WidthRequest="110"
+               HeightRequest="110"
+               AbsoluteLayout.LayoutBounds="1.0,0.16,90,130"
+               AbsoluteLayout.LayoutFlags="PositionProportional" />
+
+        <!-- Title Text -->
+        <StackLayout AbsoluteLayout.LayoutBounds="0.5,0.19,300,100"
+                     AbsoluteLayout.LayoutFlags="PositionProportional"
+                     Spacing="0"
+                     HorizontalOptions="Center">
+            <Label Text="WELCOME"
+                   FontFamily="SuperCartoonRegular"
+                   FontSize="35"
+                   TextColor="White"
+                   HorizontalTextAlignment="Center" />
+            <Label Text="BACK"
+                   FontFamily="SuperCartoonRegular"
+                   FontSize="35"
+                   TextColor="White"
+                   HorizontalTextAlignment="Center" />
+            <Label Text="LOGIN TO CONTINUE YOUR ADVENTURE"
+                   FontFamily="SuperCartoonRegular"
+                   FontSize="13"
+                   TextColor="Black"
+                   HorizontalTextAlignment="Center"
+                   AbsoluteLayout.LayoutBounds="0.5,0.997,280,40"
+                   AbsoluteLayout.LayoutFlags="PositionProportional" />
+
+        </StackLayout>
+
+        <!-- 🧱 Nickname Entry with Icon -->
+        <Border Stroke="Black"
+                StrokeThickness="2"
+                BackgroundColor="#FFFBD1"
+                WidthRequest="240"
+                HeightRequest="44"
+                AbsoluteLayout.LayoutBounds="0.5,0.39,240,44"
+                AbsoluteLayout.LayoutFlags="PositionProportional"
+                StrokeShape="RoundRectangle 15">
+            <Grid ColumnDefinitions="Auto,*"
+                  Padding="1,0"
+                  VerticalOptions="Center">
+                <!-- Icon -->
+                <Image Source="defaultprofile.png"
+                       WidthRequest="28"
+                       HeightRequest="28"
+                       Margin="10,0,5,0"
+                       VerticalOptions="Center" />
+                <!-- Entry -->
+                <Entry Grid.Column="1"
+                       x:Name="NicknameEntry"
+                       Placeholder="Enter nickname"
+                       FontFamily="SuperCartoonRegular"
+                       FontSize="18"
+                       BackgroundColor="Transparent"
+                       TextColor="Black"
+                       VerticalOptions="Center"
+                       HorizontalOptions="Start"
+                       Margin="5,0,0,0" />
+            </Grid>
+        </Border>
+
+        <!-- 🎂 Birthday Picker -->
+        <Border StrokeThickness="2"
+                Stroke="Black"
+                BackgroundColor="White"
+                StrokeShape="RoundRectangle 15"
+                WidthRequest="240"
+                HeightRequest="44"
+                AbsoluteLayout.LayoutBounds="0.5,0.48,240,44"
+                AbsoluteLayout.LayoutFlags="PositionProportional">
+            <Grid ColumnDefinitions="Auto,*" VerticalOptions="Center">
+                <Image Source="birthdaycake.png"
+                       WidthRequest="26"
+                       HeightRequest="26"
+                       Margin="10,0,5,0"
+                       VerticalOptions="Center" />
+                <DatePicker x:Name="birthdayPicker"
+                            Grid.Column="1"
+                            FontFamily="SuperCartoonRegular"
+                            FontSize="16"
+                            TextColor="Black" />
+            </Grid>
+        </Border>
+
+        <!-- 🚀 Start Button -->
+        <Button Text="Start"
+                FontFamily="SuperCartoonRegular"
+                FontSize="24"
+                WidthRequest="240"
+                HeightRequest="40"
+                BackgroundColor="#FFB800"
+                TextColor="Black"
+                CornerRadius="25"
+                Clicked="OnStartClicked"
+                AbsoluteLayout.LayoutBounds="0.5,0.60,240,100"
+                AbsoluteLayout.LayoutFlags="PositionProportional" />
+
+        <!-- ✨ Greeting -->
+        <Label x:Name="greetingLabel"
+               FontFamily="SuperCartoonRegular"
+               FontSize="18"
+               TextColor="#ffffff30"
+               HorizontalTextAlignment="Center"
+               AbsoluteLayout.LayoutBounds="0.5,0.67,280,40"
+               AbsoluteLayout.LayoutFlags="PositionProportional" />
+
+        <!-- 📝 Sign Up Button -->
+        <Button Text="Sign Up"
+                FontFamily="SuperCartoonRegular"
+                FontSize="25"
+                WidthRequest="170"
+                HeightRequest="44"
+                BackgroundColor="#ffffff30"
+                TextColor="Black"
+                BorderColor="White"
+                BorderWidth="2"
+                CornerRadius="30"
+                AbsoluteLayout.LayoutBounds="0.5,0.75,200,100"
+                AbsoluteLayout.LayoutFlags="PositionProportional" />
+
+    </AbsoluteLayout>
+    </ContentPage>

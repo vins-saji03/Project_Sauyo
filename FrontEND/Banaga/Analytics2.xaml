@@ -1,0 +1,160 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="FrontEND.Banaga.Analytics2"
+             Title="Analytics2">
+    <Grid>
+        <!-- 🌄 Background Image -->
+        <Image Source="class2.png"
+               Aspect="Fill"
+               Opacity="1"
+               IsEnabled="True"
+               HorizontalOptions="Fill"
+               VerticalOptions="Fill" />
+
+        <!-- 📦 Center White Frame -->
+        <Grid VerticalOptions="Center"
+              HorizontalOptions="Center">
+
+            <!-- ScrollView removed scrollbar visibility -->
+            <ScrollView
+                HorizontalScrollBarVisibility="Never"
+                VerticalScrollBarVisibility="Never"
+                HorizontalOptions="Center"
+                VerticalOptions="Center">
+
+                <Frame BackgroundColor="White"
+                       CornerRadius="20"
+                       Padding="15"
+                       HasShadow="True"
+                       WidthRequest="320"
+                       HorizontalOptions="Center"
+                       VerticalOptions="Center">
+
+                    <VerticalStackLayout Spacing="10">
+
+                        <Label Text="LEVEL COMPLETE!"
+                               FontAttributes="Bold"
+                               HorizontalOptions="Center"
+                               FontSize="24"
+                               TextColor="Black" />
+
+                        <Frame CornerRadius="10"
+                               Padding="0"
+                               HasShadow="False">
+                            <Image Source="draft01.png"
+                                   Aspect="AspectFill"
+                                   HeightRequest="150"/>
+                        </Frame>
+
+                        <HorizontalStackLayout Spacing="30"
+                                               HorizontalOptions="Center"
+                                               VerticalOptions="Center">
+                            <Image Source="oyo.png"
+                                   WidthRequest="80"
+                                   HeightRequest="80"
+                                   Aspect="AspectFill"/>
+                            <Image Source="silver.png"
+                                   WidthRequest="60"
+                                   HeightRequest="60"
+                                   Aspect="AspectFill"/>
+                        </HorizontalStackLayout>
+
+                        <Label Text="GOOD JOB!"
+                               FontAttributes="Bold"
+                               HorizontalOptions="Center"
+                               FontSize="20"
+                               TextColor="#222" />
+
+                        <Label Text="YOU SCORED 3/5"
+                               FontSize="16"
+                               HorizontalOptions="Center"
+                               TextColor="#444" />
+
+                        <!-- 🎮 Buttons -->
+                        <Frame BackgroundColor="#28A8E0"
+                               CornerRadius="12"
+                               Padding="10"
+                               HasShadow="False">
+                            <Frame.GestureRecognizers>
+                                <TapGestureRecognizer Tapped="OnNextLevelClicked"/>
+                            </Frame.GestureRecognizers>
+                            <HorizontalStackLayout HorizontalOptions="Center" Spacing="10">
+                                <Image Source="right.png"
+                                       WidthRequest="32"
+                                       HeightRequest="32"
+                                       VerticalOptions="Center"/>
+                                <Label Text="NEXT LEVEL"
+                                       FontAttributes="Bold"
+                                       FontSize="20"
+                                       TextColor="White"
+                                       VerticalOptions="Center"/>
+                            </HorizontalStackLayout>
+                        </Frame>
+
+                        <Frame BackgroundColor="#7839FF"
+                               CornerRadius="12"
+                               Padding="10"
+                               HasShadow="False">
+                            <Frame.GestureRecognizers>
+                                <TapGestureRecognizer Tapped="OnRestartLevelClicked"/>
+                            </Frame.GestureRecognizers>
+                            <HorizontalStackLayout HorizontalOptions="Center" Spacing="10">
+                                <Image Source="restart.png"
+                                       WidthRequest="32"
+                                       HeightRequest="32"
+                                       VerticalOptions="Center"/>
+                                <Label Text="RESTART LEVEL"
+                                       FontAttributes="Bold"
+                                       FontSize="20"
+                                       TextColor="White"
+                                       VerticalOptions="Center"/>
+                            </HorizontalStackLayout>
+                        </Frame>
+
+                        <Frame BackgroundColor="#E13C39"
+                               CornerRadius="12"
+                               Padding="10"
+                               HasShadow="False">
+                            <Frame.GestureRecognizers>
+                                <TapGestureRecognizer Tapped="OnReturnMapClicked"/>
+                            </Frame.GestureRecognizers>
+                            <HorizontalStackLayout HorizontalOptions="Center" Spacing="10">
+                                <Image Source="back.png"
+                                       WidthRequest="32"
+                                       HeightRequest="32"
+                                       VerticalOptions="Center"/>
+                                <Label Text="RETURN TO MAP"
+                                       FontAttributes="Bold"
+                                       FontSize="20"
+                                       TextColor="White"
+                                       VerticalOptions="Center"/>
+                            </HorizontalStackLayout>
+                        </Frame>
+
+                        <Frame BackgroundColor="#FFB400"
+                               CornerRadius="12"
+                               Padding="10"
+                               HasShadow="False">
+                            <Frame.GestureRecognizers>
+                                <TapGestureRecognizer Tapped="OnReturnHomeClicked"/>
+                            </Frame.GestureRecognizers>
+                            <HorizontalStackLayout HorizontalOptions="Center" Spacing="10">
+                                <Image Source="home_icon.png"
+                                       WidthRequest="32"
+                                       HeightRequest="32"
+                                       VerticalOptions="Center"/>
+                                <Label Text="RETURN TO HOME"
+                                       FontAttributes="Bold"
+                                       FontSize="20"
+                                       TextColor="White"
+                                       VerticalOptions="Center"/>
+                            </HorizontalStackLayout>
+                        </Frame>
+
+                    </VerticalStackLayout>
+                </Frame>
+            </ScrollView>
+        </Grid>
+    </Grid>
+</ContentPage>

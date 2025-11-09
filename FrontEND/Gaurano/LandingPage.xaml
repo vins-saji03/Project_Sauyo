@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="FrontEND.Gaurano.LandingPage"
+             Title="LandingPage">
+    <Grid RowDefinitions="*,Auto,Auto">
+        <Image Source="class1.png" Aspect="AspectFill" Grid.RowSpan="3" />
+        <Label Text="KARUNUNGAN ON WHEELS"
+          
+         FontSize="31"
+         FontFamily="SuperCartoon"
+         HorizontalTextAlignment="Center"
+         VerticalTextAlignment="Center"
+         FontAttributes="Bold"
+         TextColor="White"
+         HorizontalOptions="Center"
+         VerticalOptions="Center"
+         Margin="0,-340,0,10" />
+        <Label>
+            <Label.Text>
+                <![CDATA["Enhancing functional literacy through locally developed instructional materials"]]>
+            </Label.Text>
+            <Label.FontSize>11</Label.FontSize>
+            <Label.FontFamily>SuperCartoon</Label.FontFamily>
+            <Label.TextColor>#EFEA50</Label.TextColor>
+            <Label.HorizontalOptions>Center</Label.HorizontalOptions>
+            <Label.VerticalOptions>Center</Label.VerticalOptions>
+            <Label.HorizontalTextAlignment>Center</Label.HorizontalTextAlignment>
+            <Label.VerticalTextAlignment>Center</Label.VerticalTextAlignment>
+            <Label.Margin>0,-245,0,0</Label.Margin>
+        </Label>
+        <Image Source="oyo.png" 
+             Aspect="AspectFit" 
+             HeightRequest="450" 
+             WidthRequest="470"
+             HorizontalOptions="Center"
+             VerticalOptions="End"
+             Margin="-100,10,0,-5"/>
+        <Image Source="qculogo.png" 
+             Aspect="AspectFit"
+             HeightRequest="50"
+             WidthRequest="50"
+             HorizontalOptions="Center"
+             VerticalOptions="Center"
+             Margin="-70,-908,100,-380"/>
+        <Image Source="ccslogo.png" 
+             Aspect="AspectFit"
+             HeightRequest="60"
+             WidthRequest="60"
+             HorizontalOptions="Center"
+             VerticalOptions="Center"
+             Margin="-90,-910,-260,-380"/>
+        <Image Source="sisa.png" 
+             Aspect="AspectFit"
+             HeightRequest="360"
+             WidthRequest="235"
+             HorizontalOptions="Center"
+             VerticalOptions="Center"
+             Margin="160,10,60,-400"/>
+    </Grid>
+</ContentPage>

@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="FrontEND.Tresvalles.ProfilePage"
+             Title="ProfilePage">
+    <AbsoluteLayout>
+        <Grid AbsoluteLayout.LayoutBounds="90, 67">
+            <Label Text="PROFILE" FontSize="64" TextColor="Black" TranslationX="2" TranslationY="2"/>
+            <Label Text="PROFILE" FontSize="64" TextColor="White"/>
+        </Grid>
+        <Border BackgroundColor="White" WidthRequest="333" HeightRequest="709" StrokeThickness="2" StrokeShape="RoundRectangle 16" AbsoluteLayout.LayoutBounds="43, 147"/>
+
+        <Label Text="HELLO STUDENTS!" TextColor="#1E1E1E" FontSize="40" AbsoluteLayout.LayoutBounds="60, 156"/>
+        <Label Text="UPDATE YOUR INFORMATION HERE" TextColor="#B3000000" FontSize="16" AbsoluteLayout.LayoutBounds="90, 222"/>
+        <Label Text="First Name" TextColor="Black" FontSize="17" AbsoluteLayout.LayoutBounds="70, 261"/>
+        <Border BackgroundColor="#D9D9D9" WidthRequest="274" HeightRequest="50" StrokeShape="RoundRectangle 16" StrokeThickness="0" AbsoluteLayout.LayoutBounds="68, 280">
+            <Entry x:Name="firstname" Placeholder="First  Name" TextColor="Black" FontSize="36"/>
+        </Border>
+        <Label Text="Last Name" TextColor="Black" FontSize="17" AbsoluteLayout.LayoutBounds="70, 344"/>
+        <Border BackgroundColor="#D9D9D9" WidthRequest="274" HeightRequest="50" StrokeShape="RoundRectangle 16" StrokeThickness="0" AbsoluteLayout.LayoutBounds="68, 365">
+            <Entry x:Name="lastname" Placeholder="Last Name" TextColor="Black" FontSize="36"/>
+        </Border>
+        <Label Text="Nickname" TextColor="Black" FontSize="17" AbsoluteLayout.LayoutBounds="70, 431"/>
+        <Border BackgroundColor="#D9D9D9" WidthRequest="274" HeightRequest="50" StrokeShape="RoundRectangle 16" StrokeThickness="0" AbsoluteLayout.LayoutBounds="68, 450">
+            <Entry x:Name="nickname" Placeholder="Nickname" TextColor="Black" FontSize="36"/>
+        </Border>
+        <Label Text="Birthday" TextColor="Black" FontSize="17" AbsoluteLayout.LayoutBounds="70, 515"/>
+        <Border BackgroundColor="#D9D9D9" WidthRequest="274" HeightRequest="50" StrokeShape="RoundRectangle 16" StrokeThickness="0" AbsoluteLayout.LayoutBounds="68, 535">
+            <DatePicker x:Name="birthday" TextColor="Black" FontSize="18" HorizontalOptions="Fill"/>
+        </Border>
+        <Label Text="Barangay" TextColor="Black" FontSize="17" AbsoluteLayout.LayoutBounds="70, 600"/>
+        <Border BackgroundColor="#D9D9D9" WidthRequest="274" HeightRequest="50" StrokeShape="RoundRectangle 16" StrokeThickness="0" AbsoluteLayout.LayoutBounds="68, 619">
+            <Picker x:Name="barangay"/>
+        </Border>
+        <Label Text="Sex" TextColor="Black" FontSize="17" AbsoluteLayout.LayoutBounds="200, 675"/>
+
+        <Grid AbsoluteLayout.LayoutBounds="116, 700">
+            <Button BackgroundColor="#6DE9FF" BorderWidth="2" BorderColor="Black" CornerRadius="16" HeightRequest="81" WidthRequest="81">
+            </Button>
+            <Label Text="Male" TextColor="Black" FontSize="17" HorizontalOptions="Center"/>
+            <Image Source="student.png" HeightRequest="50"/>
+            <Image x:Name="MaleImage" Source="checked.png" HeightRequest="30" IsVisible="False"/>
+            <Button x:Name="MaleFrame" CornerRadius="16" HeightRequest="81" WidthRequest="81" Clicked="MaleClicked">
+            </Button>
+        </Grid>
+
+        <Grid AbsoluteLayout.LayoutBounds="224, 700">
+            <Button BackgroundColor="#FF6DDA" BorderWidth="2" BorderColor="Black" CornerRadius="16" HeightRequest="81" WidthRequest="81">
+            </Button>
+            <Label Text="Female" TextColor="Black" FontSize="17" HorizontalOptions="Center"/>
+            <Image Source="student1.png" HeightRequest="50"/>
+            <Image x:Name="FemaleImage" Source="checked.png" HeightRequest="30" IsVisible="False"/>
+            <Button x:Name="FemaleFrame" CornerRadius="16" HeightRequest="81" WidthRequest="81" Clicked="FemaleClicked">
+            </Button>
+        </Grid>
+
+        <Image x:Name="back_button" Source="back_button.png" HeightRequest="48" AbsoluteLayout.LayoutBounds="11, 853">
+            <Image.GestureRecognizers>
+                <TapGestureRecognizer Tapped="BackTapped"/>
+            </Image.GestureRecognizers>
+        </Image>
+
+        <Button x:Name="confirm_button" Text="Confirm" FontSize="24" CornerRadius="20" WidthRequest="127" HeightRequest="45" BackgroundColor="#79FF9D" BorderWidth="1" BorderColor="Black" Clicked="ConfirmClicked" AbsoluteLayout.LayoutBounds="69, 790"/>
+        <Button x:Name="cancel_button" Text="Cancel" FontSize="24" CornerRadius="20" WidthRequest="127" HeightRequest="45" BackgroundColor="#FF797C" BorderWidth="1" BorderColor="Black" Clicked="CancelClicked" AbsoluteLayout.LayoutBounds="224, 790"/>
+    </AbsoluteLayout>
+</ContentPage>
